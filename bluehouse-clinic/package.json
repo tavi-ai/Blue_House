@@ -1,0 +1,8 @@
+{
+  "name": "bluehouse-clinic-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bluehouse Clinic patient website and local SQLite booking prototype",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "engines": {"node": ">=22.5"}
+}
